@@ -93,7 +93,7 @@ export function App() {
     }
   });
 
-  const [activeModule, setActiveModule] = useState<ModuleId>('visualizer');
+  const [activeModule, setActiveModule] = useState<ModuleId>('module1');
   const [sidebarOpen, setSidebarOpen] = useState<boolean>(false);
   const [progress, setProgress] = useState<TrainingProgress>(loadInitialProgress);
   const [theme, setTheme] = useState<'dark' | 'light'>(() => {
@@ -255,18 +255,6 @@ export function App() {
     badge?: string;
   }> = [
     {
-      id: 'visualizer',
-      label: UI_STRINGS.nav.visualizer[lang],
-      icon: <Eye className="w-4 h-4" />,
-      badge: 'LIVE',
-    },
-    {
-      id: 'constructor',
-      label: UI_STRINGS.nav.constructor[lang],
-      icon: <Boxes className="w-4 h-4" />,
-      badge: 'NEW',
-    },
-    {
       id: 'module1',
       label: UI_STRINGS.nav.module1[lang],
       icon: <Cpu className="w-4 h-4" />,
@@ -303,6 +291,18 @@ export function App() {
       id: 'docs',
       label: UI_STRINGS.nav.docs[lang],
       icon: <BookOpen className="w-4 h-4" />,
+    },
+    {
+      id: 'visualizer',
+      label: UI_STRINGS.nav.visualizer[lang],
+      icon: <Eye className="w-4 h-4" />,
+      badge: 'LIVE',
+    },
+    {
+      id: 'constructor',
+      label: UI_STRINGS.nav.constructor[lang],
+      icon: <Boxes className="w-4 h-4" />,
+      badge: 'NEW',
     },
   ];
 
