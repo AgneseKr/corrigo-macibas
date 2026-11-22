@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540">
+  <defs>
+    <linearGradient id="housing15" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="face15" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#dbe2ea"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="720" height="540" fill="#0f172a"/>
+  <rect x="0" y="210" width="720" height="120" fill="#1e293b"/>
+  <!-- Controller Body -->
+  <rect x="44" y="24" width="632" height="492" rx="14" fill="url(#housing15)" stroke="#475569" stroke-width="2.5"/>
+  <rect x="54" y="30" width="612" height="58" rx="6" fill="#1e293b"/>
+  <rect x="54" y="452" width="612" height="58" rx="6" fill="#1e293b"/>
+
+  <!-- Top Terminals: Power, RS485, RJ45, AO1-AO3, DO1-DO4 -->
+  <rect x="64" y="34" width="80" height="50" rx="4" fill="#008a3d"/>
+  <rect x="156" y="34" width="84" height="50" rx="4" fill="#008a3d"/>
+  <rect x="252" y="34" width="74" height="50" rx="4" fill="#334155" stroke="#64748b"/>
+  <rect x="266" y="42" width="46" height="32" rx="2" fill="#0f172a"/>
+  <rect x="342" y="34" width="136" height="50" rx="4" fill="#008a3d"/>
+  <rect x="488" y="34" width="166" height="50" rx="4" fill="#008a3d"/>
+
+  <!-- Bottom Terminals: AI1-AI2, DI1-DI4, UI1-UI2, Ext Disp -->
+  <rect x="64" y="456" width="108" height="50" rx="4" fill="#008a3d"/>
+  <rect x="184" y="456" width="174" height="50" rx="4" fill="#008a3d"/>
+  <rect x="370" y="456" width="108" height="50" rx="4" fill="#008a3d"/>
+  <rect x="568" y="456" width="76" height="50" rx="4" fill="#334155" stroke="#64748b"/>
+  <rect x="584" y="465" width="44" height="32" rx="2" fill="#0f172a"/>
+
+  <!-- Screws Top -->
+  <g fill="#cbd5e1" stroke="#334155" stroke-width="1.5">
+    <circle cx="84" cy="58" r="8.5"/><circle cx="122" cy="58" r="8.5"/>
+    <circle cx="174" cy="58" r="8"/><circle cx="198" cy="58" r="8"/><circle cx="222" cy="58" r="8"/>
+    <circle cx="360" cy="58" r="8.5"/><circle cx="392" cy="58" r="8.5"/><circle cx="424" cy="58" r="8.5"/><circle cx="456" cy="58" r="8.5"/>
+    <circle cx="508" cy="58" r="8.5"/><circle cx="540" cy="58" r="8.5"/><circle cx="572" cy="58" r="8.5"/><circle cx="604" cy="58" r="8.5"/><circle cx="636" cy="58" r="8.5"/>
+  </g>
+  <!-- Screws Bottom -->
+  <g fill="#cbd5e1" stroke="#334155" stroke-width="1.5">
+    <circle cx="84" cy="482" r="8.5"/><circle cx="116" cy="482" r="8.5"/><circle cx="148" cy="482" r="8.5"/>
+    <circle cx="204" cy="482" r="8.5"/><circle cx="236" cy="482" r="8.5"/><circle cx="268" cy="482" r="8.5"/><circle cx="300" cy="482" r="8.5"/><circle cx="332" cy="482" r="8.5"/>
+    <circle cx="390" cy="482" r="8.5"/><circle cx="422" cy="482" r="8.5"/><circle cx="454" cy="482" r="8.5"/>
+  </g>
+
+  <!-- Faceplate -->
+  <rect x="54" y="102" width="612" height="336" rx="8" fill="url(#face15)" stroke="#94a3b8"/>
+  <rect x="54" y="102" width="612" height="10" rx="2" fill="#009a44"/>
+
+  <g font-family="monospace" font-size="10.5" font-weight="bold" fill="#1e293b" text-anchor="middle">
+    <text x="84" y="128">1:G</text><text x="122" y="128">2:G0</text>
+    <text x="198" y="128">RS485-1</text><text x="289" y="128">TCP/IP</text>
+    <text x="360" y="128">AO1</text><text x="392" y="128">AO2</text><text x="424" y="128">AO3</text><text x="456" y="128">AG</text>
+    <text x="508" y="128">GDO</text><text x="540" y="128">DO1</text><text x="572" y="128">DO2</text><text x="604" y="128">DO3</text><text x="636" y="128">DO4</text>
+
+    <text x="84" y="426">AI1</text><text x="116" y="426">AI2</text><text x="148" y="426">AG</text>
+    <text x="204" y="426">DI1</text><text x="236" y="426">DI2</text><text x="268" y="426">DI3</text><text x="300" y="426">DI4</text><text x="332" y="426">+C</text>
+    <text x="390" y="426">UI1</text><text x="422" y="426">UI2</text><text x="454" y="426">AG</text>
+    <text x="606" y="426">EXT DISP</text>
+  </g>
+
+  <rect x="78" y="156" width="110" height="34" rx="4" fill="#009a44"/>
+  <text x="133" y="180" font-family="sans-serif" font-size="20" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="3">REGIN</text>
+  <text x="78" y="218" font-family="sans-serif" font-size="24" font-weight="800" fill="#0f172a">Corrigo Ardo 15 I/O</text>
+  <text x="78" y="242" font-family="monospace" font-size="14" font-weight="700" fill="#475569">VCA152W-4  (Blind / External Display Ready)</text>
+  <text x="78" y="266" font-family="sans-serif" font-size="12" fill="#64748b">Compact DIN-rail | 2x AI, 2x UI, 4x DI, 3x AO, 4x DO</text>
+
+  <!-- Status & Web/Cloud Box -->
+  <rect x="78" y="290" width="560" height="100" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="110" cy="326" r="7" fill="#22c55e"/><text x="128" y="331" font-family="monospace" font-size="13" fill="#e2e8f0">PWR 24V</text>
+  <circle cx="250" cy="326" r="7" fill="#22c55e"/><text x="268" y="331" font-family="monospace" font-size="13" fill="#e2e8f0">RUN / CLOUDigo</text>
+  <circle cx="440" cy="326" r="7" fill="#f59e0b"/><text x="458" y="331" font-family="monospace" font-size="13" fill="#e2e8f0">RS485 BUS</text>
+  <circle cx="110" cy="364" r="7" fill="#475569"/><text x="128" y="369" font-family="monospace" font-size="13" fill="#94a3b8">ALARM</text>
+  <text x="250" y="369" font-family="monospace" font-size="12" fill="#38bdf8">Connect E3-DSP or configure via Web UI / Application Tool</text>
+</svg>

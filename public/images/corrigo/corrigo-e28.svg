@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="legacyBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="legacyFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="legacyLcd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#67a3d9"/>
+      <stop offset="100%" stop-color="#4582b8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="960" height="540" fill="#0f172a"/>
+  <rect x="0" y="210" width="960" height="120" fill="#1e293b"/>
+
+  <!-- Legacy Gen 3 Housing -->
+  <rect x="34" y="24" width="892" height="492" rx="10" fill="url(#legacyBody)" stroke="#334155" stroke-width="2.5"/>
+  <rect x="44" y="30" width="872" height="58" rx="4" fill="#0f172a"/>
+  <rect x="44" y="452" width="872" height="58" rx="4" fill="#0f172a"/>
+
+  <!-- Top Legacy Terminal Blocks -->
+  <rect x="54" y="34" width="82" height="50" rx="3" fill="#15803d"/>
+  <rect x="166" y="34" width="84" height="50" rx="3" fill="#15803d"/>
+  <rect x="258" y="34" width="84" height="50" rx="3" fill="#15803d"/>
+  <rect x="358" y="34" width="74" height="50" rx="3" fill="#334155"/>
+  <rect x="372" y="42" width="46" height="32" rx="2" fill="#0f172a"/>
+  <rect x="454" y="34" width="196" height="50" rx="3" fill="#15803d"/>
+  <rect x="656" y="34" width="256" height="50" rx="3" fill="#15803d"/>
+
+  <!-- Bottom Legacy Terminal Blocks -->
+  <rect x="54" y="456" width="198" height="50" rx="3" fill="#15803d"/>
+  <rect x="258" y="456" width="322" height="50" rx="3" fill="#15803d"/>
+  <rect x="586" y="456" width="196" height="50" rx="3" fill="#15803d"/>
+  <rect x="816" y="456" width="76" height="50" rx="3" fill="#334155"/>
+  <rect x="832" y="465" width="44" height="32" rx="2" fill="#0f172a"/>
+
+  <!-- Screws -->
+  <g fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5">
+    <circle cx="76" cy="58" r="8.5"/><circle cx="114" cy="58" r="8.5"/>
+    <circle cx="184" cy="58" r="8"/><circle cx="208" cy="58" r="8"/><circle cx="232" cy="58" r="8"/>
+    <circle cx="276" cy="58" r="8"/><circle cx="300" cy="58" r="8"/><circle cx="324" cy="58" r="8"/>
+    <circle cx="472" cy="58" r="8.5"/><circle cx="504" cy="58" r="8.5"/><circle cx="536" cy="58" r="8.5"/><circle cx="568" cy="58" r="8.5"/><circle cx="600" cy="58" r="8.5"/><circle cx="632" cy="58" r="8.5"/>
+    <circle cx="672" cy="58" r="8.5"/><circle cx="704" cy="58" r="8.5"/><circle cx="736" cy="58" r="8.5"/><circle cx="768" cy="58" r="8.5"/><circle cx="800" cy="58" r="8.5"/><circle cx="832" cy="58" r="8.5"/><circle cx="864" cy="58" r="8.5"/><circle cx="896" cy="58" r="8.5"/>
+
+    <circle cx="76" cy="482" r="8.5"/><circle cx="108" cy="482" r="8.5"/><circle cx="140" cy="482" r="8.5"/><circle cx="172" cy="482" r="8.5"/><circle cx="204" cy="482" r="8.5"/><circle cx="236" cy="482" r="8.5"/>
+    <circle cx="276" cy="482" r="8.5"/><circle cx="308" cy="482" r="8.5"/><circle cx="340" cy="482" r="8.5"/><circle cx="372" cy="482" r="8.5"/><circle cx="404" cy="482" r="8.5"/><circle cx="436" cy="482" r="8.5"/><circle cx="468" cy="482" r="8.5"/><circle cx="500" cy="482" r="8.5"/><circle cx="532" cy="482" r="8.5"/><circle cx="564" cy="482" r="8.5"/>
+    <circle cx="604" cy="482" r="8.5"/><circle cx="636" cy="482" r="8.5"/><circle cx="668" cy="482" r="8.5"/><circle cx="700" cy="482" r="8.5"/><circle cx="732" cy="482" r="8.5"/><circle cx="764" cy="482" r="8.5"/>
+  </g>
+
+  <!-- Faceplate -->
+  <rect x="44" y="102" width="872" height="336" rx="6" fill="url(#legacyFace)" stroke="#64748b"/>
+  <rect x="44" y="102" width="872" height="8" fill="#1e3a8a"/>
+
+  <g font-family="monospace" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="76" y="128">G</text><text x="114" y="128">G0</text>
+    <text x="208" y="128">Port 1 (RS485)</text><text x="300" y="128">Port 2 (RS485)</text><text x="395" y="128">TCP/IP (W)</text>
+    <text x="472" y="128">AO1</text><text x="504" y="128">AO2</text><text x="536" y="128">AO3</text><text x="568" y="128">AO4</text><text x="600" y="128">AO5</text><text x="632" y="128">G0</text>
+    <text x="672" y="128">GDO</text><text x="704" y="128">DO1</text><text x="736" y="128">DO2</text><text x="768" y="128">DO3</text><text x="800" y="128">DO4</text><text x="832" y="128">DO5</text><text x="864" y="128">DO6</text><text x="896" y="128">DO7</text>
+
+    <text x="76" y="426">AI1</text><text x="108" y="426">AI2</text><text x="140" y="426">AG</text><text x="172" y="426">AI3</text><text x="204" y="426">AI4</text><text x="236" y="426">AG</text>
+    <text x="276" y="426">DI1</text><text x="308" y="426">DI2</text><text x="340" y="426">DI3</text><text x="372" y="426">DI4</text><text x="404" y="426">+C</text><text x="436" y="426">DI5</text><text x="468" y="426">DI6</text><text x="500" y="426">DI7</text><text x="532" y="426">DI8</text><text x="564" y="426">+C</text>
+    <text x="604" y="426">UI1</text><text x="636" y="426">UI2</text><text x="668" y="426">AG</text><text x="700" y="426">UI3</text><text x="732" y="426">UI4</text><text x="764" y="426">AG</text>
+    <text x="854" y="426">E3-DSP</text>
+  </g>
+
+  <text x="68" y="176" font-family="sans-serif" font-size="22" font-weight="900" fill="#1e3a8a" letter-spacing="2">REGIN LEGACY</text>
+  <text x="68" y="212" font-family="sans-serif" font-size="24" font-weight="800" fill="#0f172a">Corrigo E28 (E283DW-3)</text>
+  <text x="68" y="236" font-family="monospace" font-size="13" fill="#475569">Gen 3 Hardware | Firmware 3.x | E tool</text>
+  <text x="68" y="260" font-family="sans-serif" font-size="12" fill="#475569">EXOline / Modbus RTU | TCP/IP only on 'W' models</text>
+
+  <!-- Legacy Status LEDs -->
+  <rect x="68" y="286" width="290" height="106" rx="6" fill="#1e293b"/>
+  <circle cx="96" cy="324" r="6" fill="#22c55e"/><text x="114" y="328" font-family="monospace" font-size="12" fill="#e2e8f0">PWR (24V AC/DC)</text>
+  <circle cx="96" cy="358" r="6" fill="#f59e0b"/><text x="114" y="362" font-family="monospace" font-size="12" fill="#e2e8f0">TX/RX EXOline</text>
+  <circle cx="248" cy="324" r="6" fill="#ef4444"/><text x="266" y="328" font-family="monospace" font-size="12" fill="#e2e8f0">ALARM</text>
+
+  <!-- Legacy Blue LCD & Buttons -->
+  <rect x="420" y="150" width="460" height="242" rx="8" fill="#334155" stroke="#1e293b" stroke-width="2"/>
+  <rect x="444" y="170" width="276" height="110" rx="4" fill="url(#legacyLcd)" stroke="#0f172a" stroke-width="2"/>
+  <g font-family="monospace" font-size="14" font-weight="700" fill="#0f172a">
+    <text x="456" y="196">Supply temp:  21.4 C</text>
+    <text x="456" y="218">Setpoint   :  21.0 C</text>
+    <text x="456" y="240">Run mode   :  Auto</text>
+    <text x="456" y="262">Status     :  Normal</text>
+  </g>
+  <g fill="#475569" stroke="#94a3b8" stroke-width="1.5">
+    <rect x="772" y="176" width="38" height="30" rx="3"/>
+    <rect x="772" y="248" width="38" height="30" rx="3"/>
+    <rect x="730" y="212" width="38" height="30" rx="3"/>
+    <rect x="814" y="212" width="38" height="30" rx="3"/>
+    <rect x="772" y="212" width="38" height="30" rx="3" fill="#2563eb"/>
+    <rect x="444" y="310" width="82" height="34" rx="3"/>
+    <rect x="540" y="310" width="110" height="34" rx="3" fill="#991b1b"/>
+  </g>
+  <g font-family="sans-serif" font-size="12" font-weight="bold" fill="#f8fafc" text-anchor="middle">
+    <text x="791" y="196">▲</text><text x="791" y="268">▼</text>
+    <text x="749" y="232">◀</text><text x="833" y="232">▶</text>
+    <text x="791" y="232">OK</text>
+    <text x="485" y="332">C</text><text x="595" y="332">ALARM</text>
+  </g>
+</svg>

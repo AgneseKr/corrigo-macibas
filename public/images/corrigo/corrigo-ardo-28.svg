@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="housingGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#dbe2ea"/>
+    </linearGradient>
+    <linearGradient id="lcdGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a3be6e"/>
+      <stop offset="100%" stop-color="#87a354"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background mounting rail shadow -->
+  <rect x="0" y="0" width="960" height="540" fill="#0f172a"/>
+  <!-- DIN rail -->
+  <rect x="0" y="210" width="960" height="120" fill="#1e293b"/>
+  <rect x="0" y="220" width="960" height="6" fill="#475569"/>
+  <rect x="0" y="314" width="960" height="6" fill="#475569"/>
+
+  <!-- Main Controller Body -->
+  <rect x="34" y="24" width="892" height="492" rx="14" fill="url(#housingGrad)" stroke="#475569" stroke-width="2.5" filter="url(#shadow)"/>
+  <!-- Upper & Lower Terminal Bays -->
+  <rect x="44" y="30" width="872" height="58" rx="6" fill="#1e293b"/>
+  <rect x="44" y="452" width="872" height="58" rx="6" fill="#1e293b"/>
+
+  <!-- Top Terminal Blocks (Regin Green) -->
+  <!-- Power G, G0 -->
+  <rect x="54" y="34" width="82" height="50" rx="4" fill="#008a3d" stroke="#005e29" stroke-width="1.5"/>
+  <!-- RS485 Port 1 -->
+  <rect x="166" y="34" width="84" height="50" rx="4" fill="#008a3d" stroke="#005e29" stroke-width="1.5"/>
+  <!-- RS485 Port 2 -->
+  <rect x="258" y="34" width="84" height="50" rx="4" fill="#008a3d" stroke="#005e29" stroke-width="1.5"/>
+  <!-- RJ45 Ethernet -->
+  <rect x="358" y="34" width="74" height="50" rx="4" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="372" y="42" width="46" height="32" rx="2" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="383" y="38" width="24" height="8" fill="#0f172a"/>
+  <circle cx="378" cy="79" r="3" fill="#22c55e"/>
+  <circle cx="412" cy="79" r="3" fill="#f59e0b"/>
+  <!-- AO1-AO5 + AGnd -->
+  <rect x="454" y="34" width="196" height="50" rx="4" fill="#008a3d" stroke="#005e29" stroke-width="1.5"/>
+  <!-- GDO + DO1-DO7 -->
+  <rect x="656" y="34" width="256" height="50" rx="4" fill="#008a3d" stroke="#005e29" stroke-width="1.5"/>
+
+  <!-- Bottom Terminal Blocks (Regin Green) -->
+  <!-- AI1-AI4 + AGnd -->
+  <rect x="54" y="456" width="198" height="50" rx="4" fill="#008a3d" stroke="#005e29" stroke-width="1.5"/>
+  <!-- DI1-DI8 +C -->
+  <rect x="258" y="456" width="322" height="50" rx="4" fill="#008a3d" stroke="#005e29" stroke-width="1.5"/>
+  <!-- UI1-UI4 + AGnd -->
+  <rect x="586" y="456" width="196" height="50" rx="4" fill="#008a3d" stroke="#005e29" stroke-width="1.5"/>
+  <!-- Ext Display 4P4C -->
+  <rect x="816" y="456" width="76" height="50" rx="4" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="832" y="465" width="44" height="32" rx="2" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/>
+
+  <!-- Terminal Screw Visuals Top -->
+  <g fill="#cbd5e1" stroke="#334155" stroke-width="1.5">
+    <!-- G, G0 -->
+    <circle cx="76" cy="58" r="9"/><circle cx="114" cy="58" r="9"/>
+    <!-- RS485 P1 -->
+    <circle cx="184" cy="58" r="8"/><circle cx="208" cy="58" r="8"/><circle cx="232" cy="58" r="8"/>
+    <!-- RS485 P2 -->
+    <circle cx="276" cy="58" r="8"/><circle cx="300" cy="58" r="8"/><circle cx="324" cy="58" r="8"/>
+    <!-- AO -->
+    <circle cx="472" cy="58" r="8.5"/><circle cx="504" cy="58" r="8.5"/><circle cx="536" cy="58" r="8.5"/><circle cx="568" cy="58" r="8.5"/><circle cx="600" cy="58" r="8.5"/><circle cx="632" cy="58" r="8.5"/>
+    <!-- DO -->
+    <circle cx="672" cy="58" r="8.5"/><circle cx="704" cy="58" r="8.5"/><circle cx="736" cy="58" r="8.5"/><circle cx="768" cy="58" r="8.5"/><circle cx="800" cy="58" r="8.5"/><circle cx="832" cy="58" r="8.5"/><circle cx="864" cy="58" r="8.5"/><circle cx="896" cy="58" r="8.5"/>
+  </g>
+  <!-- Terminal Screw Visuals Bottom -->
+  <g fill="#cbd5e1" stroke="#334155" stroke-width="1.5">
+    <!-- AI -->
+    <circle cx="76" cy="482" r="8.5"/><circle cx="108" cy="482" r="8.5"/><circle cx="140" cy="482" r="8.5"/><circle cx="172" cy="482" r="8.5"/><circle cx="204" cy="482" r="8.5"/><circle cx="236" cy="482" r="8.5"/>
+    <!-- DI -->
+    <circle cx="276" cy="482" r="8.5"/><circle cx="308" cy="482" r="8.5"/><circle cx="340" cy="482" r="8.5"/><circle cx="372" cy="482" r="8.5"/><circle cx="404" cy="482" r="8.5"/><circle cx="436" cy="482" r="8.5"/><circle cx="468" cy="482" r="8.5"/><circle cx="500" cy="482" r="8.5"/><circle cx="532" cy="482" r="8.5"/><circle cx="564" cy="482" r="8.5"/>
+    <!-- UI -->
+    <circle cx="604" cy="482" r="8.5"/><circle cx="636" cy="482" r="8.5"/><circle cx="668" cy="482" r="8.5"/><circle cx="700" cy="482" r="8.5"/><circle cx="732" cy="482" r="8.5"/><circle cx="764" cy="482" r="8.5"/>
+  </g>
+
+  <!-- Main Front Faceplate -->
+  <rect x="44" y="102" width="872" height="336" rx="8" fill="url(#faceGrad)" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Regin Brand Accent Bar -->
+  <rect x="44" y="102" width="872" height="10" rx="2" fill="#009a44"/>
+
+  <!-- Top Pin Labels on Faceplate -->
+  <g font-family="monospace" font-size="11" font-weight="bold" fill="#1e293b" text-anchor="middle">
+    <text x="76" y="128">1:G</text><text x="114" y="128">2:G0</text>
+    <text x="208" y="128">RS485-1 (60-62)</text>
+    <text x="300" y="128">RS485-2 (70-72)</text>
+    <text x="395" y="128">TCP/IP</text>
+    <text x="472" y="128">AO1</text><text x="504" y="128">AO2</text><text x="536" y="128">AO3</text><text x="568" y="128">AO4</text><text x="600" y="128">AO5</text><text x="632" y="128">AG</text>
+    <text x="672" y="128">GDO</text><text x="704" y="128">DO1</text><text x="736" y="128">DO2</text><text x="768" y="128">DO3</text><text x="800" y="128">DO4</text><text x="832" y="128">DO5</text><text x="864" y="128">DO6</text><text x="896" y="128">DO7</text>
+  </g>
+
+  <!-- Bottom Pin Labels on Faceplate -->
+  <g font-family="monospace" font-size="11" font-weight="bold" fill="#1e293b" text-anchor="middle">
+    <text x="76" y="426">AI1</text><text x="108" y="426">AI2</text><text x="140" y="426">AG</text><text x="172" y="426">AI3</text><text x="204" y="426">AI4</text><text x="236" y="426">AG</text>
+    <text x="276" y="426">DI1</text><text x="308" y="426">DI2</text><text x="340" y="426">DI3</text><text x="372" y="426">DI4</text><text x="404" y="426">+C</text><text x="436" y="426">DI5</text><text x="468" y="426">DI6</text><text x="500" y="426">DI7</text><text x="532" y="426">DI8</text><text x="564" y="426">+C</text>
+    <text x="604" y="426">UI1</text><text x="636" y="426">UI2</text><text x="668" y="426">AG</text><text x="700" y="426">UI3</text><text x="732" y="426">UI4</text><text x="764" y="426">AG</text>
+    <text x="854" y="426">EXT DISP</text>
+  </g>
+
+  <!-- Left Info Area: REGIN Logo & Model Details -->
+  <rect x="68" y="152" width="120" height="36" rx="4" fill="#009a44"/>
+  <text x="128" y="177" font-family="sans-serif" font-size="22" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="3">REGIN</text>
+  <text x="68" y="214" font-family="sans-serif" font-size="24" font-weight="800" fill="#0f172a">Corrigo Ardo</text>
+  <text x="68" y="238" font-family="monospace" font-size="14" font-weight="700" fill="#475569">VCA282DW-4  |  28 I/O  |  Gen 5.0</text>
+  <text x="68" y="260" font-family="sans-serif" font-size="12" fill="#64748b">Supply: 24 V AC/DC  |  TCP/IP + CLOUDigo</text>
+
+  <!-- Status LED Array -->
+  <rect x="68" y="286" width="290" height="106" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="84" y="308" font-family="monospace" font-size="11" font-weight="bold" fill="#94a3b8">STATUS INDICATORS</text>
+  <circle cx="96" cy="334" r="6" fill="#22c55e"/><text x="112" y="338" font-family="monospace" font-size="11" fill="#e2e8f0">PWR (24V OK)</text>
+  <circle cx="96" cy="364" r="6" fill="#22c55e"/><text x="112" y="368" font-family="monospace" font-size="11" fill="#e2e8f0">RUN / CLOUDigo</text>
+  <circle cx="242" cy="334" r="6" fill="#f59e0b"/><text x="258" y="338" font-family="monospace" font-size="11" fill="#e2e8f0">TX/RX 485</text>
+  <circle cx="242" cy="364" r="6" fill="#475569"/><text x="258" y="368" font-family="monospace" font-size="11" fill="#94a3b8">ALARM</text>
+
+  <!-- Built-in 4-line LCD Screen + Buttons -->
+  <rect x="420" y="150" width="460" height="242" rx="10" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <rect x="444" y="170" width="276" height="110" rx="4" fill="url(#lcdGrad)" stroke="#0f172a" stroke-width="2"/>
+  <g font-family="monospace" font-size="14" font-weight="700" fill="#14230a">
+    <text x="456" y="196">Supply Air:  21.4 C</text>
+    <text x="456" y="218">Setpoint  :  21.0 C</text>
+    <text x="456" y="240">Mode: Auto  Run: On</text>
+    <text x="456" y="262">CLOUDigo  :  Online</text>
+  </g>
+  <!-- Keypad -->
+  <g fill="#334155" stroke="#64748b" stroke-width="1.5">
+    <rect x="772" y="176" width="38" height="30" rx="4"/><!-- UP -->
+    <rect x="772" y="248" width="38" height="30" rx="4"/><!-- DOWN -->
+    <rect x="730" y="212" width="38" height="30" rx="4"/><!-- LEFT -->
+    <rect x="814" y="212" width="38" height="30" rx="4"/><!-- RIGHT -->
+    <rect x="772" y="212" width="38" height="30" rx="4" fill="#009a44"/><!-- OK -->
+    <rect x="444" y="310" width="82" height="34" rx="4"/><!-- C -->
+    <rect x="540" y="310" width="110" height="34" rx="4" fill="#7f1d1d"/><!-- ALARM -->
+    <rect x="664" y="310" width="88" height="34" rx="4"/><!-- INFO -->
+  </g>
+  <g font-family="sans-serif" font-size="12" font-weight="bold" fill="#f8fafc" text-anchor="middle">
+    <text x="791" y="196">▲</text><text x="791" y="268">▼</text>
+    <text x="749" y="232">◀</text><text x="833" y="232">▶</text>
+    <text x="791" y="232">OK</text>
+    <text x="485" y="332">C (ESC)</text>
+    <text x="595" y="332">ALARM</text>
+    <text x="708" y="332">INFO</text>
+  </g>
+</svg>
