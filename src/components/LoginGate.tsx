@@ -6,9 +6,11 @@ import React, { useState } from 'react';
 import { Lock, User, Eye, EyeOff, LogIn, Sun, Moon, Languages, ShieldAlert } from 'lucide-react';
 import type { Language } from '../types/training';
 
-// SHA-256 of `${username.trim().toLowerCase()}::${password}`
-const EXPECTED_CREDENTIAL_HASH =
-  '2b44f7e2ebc0e0c70c17171ba3f3387740bfd261837d7ac81235a40c5dbfe0ce';
+// SHA-256 of `${username.trim().toLowerCase()}::${password}` (one entry per allowed account)
+const EXPECTED_CREDENTIAL_HASHES: string[] = [
+  '2b44f7e2ebc0e0c70c17171ba3f3387740bfd261837d7ac81235a40c5dbfe0ce',
+  '6f8fe5b756d3afbbdb7456585309e94ae589add2bdc24594a765b9d5bb5d6d9d',
+];
 
 export const AUTH_STORAGE_KEY = 'regin-corrigo-auth-session-v1';
 
@@ -120,7 +122,7 @@ export const LoginGate: React.FC<LoginGateProps> = ({
     try {
       const candidate = `${cleanUser.toLowerCase()}::${password}`;
       const digest = await computeDigestHex(candidate);
-      if (digest === EXPECTED_CREDENTIAL_HASH) {
+      if (EXPECTED_CREDENTIAL_HASHES.includes(digest)) {
         onAuthenticated(cleanUser.toUpperCase(), rememberMe);
       } else {
         setErrorMsg(
